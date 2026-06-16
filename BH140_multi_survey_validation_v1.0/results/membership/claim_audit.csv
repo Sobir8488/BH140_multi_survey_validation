@@ -1,0 +1,6 @@
+claim,evidence,level,required_upgrade
+Gaia wide-field membership,GMM/source-level Gaia DR3 member population and quality audit,secure,"Report model family, priors, threshold sensitivity, and full source table"
+Outer anisotropy / tidal structure,Rayleigh p=1.383e-98,candidate,Matched control fields; PM coherence; NIR/HST CMD consistency; orbit alignment
+Internal rotation,sign-flip p=0.05694; angle p=0.9101,not claimed,Stable rotation-axis scan and RV gradient confirmation
+Physical lower-MS mass function,Requires HST/MGCS completeness and official isochrone grid,candidate/not claimed,"Artificial-star completeness C(m,R), PARSEC/MIST/BaSTI sensitivity, binary/reddening audit"
+Orbit/origin class,"Requires consistent D, PM, RV and coordinate convention",externally supported,Monte Carlo orbit with documented Galactic potential and solar parameters

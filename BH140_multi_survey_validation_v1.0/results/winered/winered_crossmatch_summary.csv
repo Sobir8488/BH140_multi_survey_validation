@@ -1,0 +1,2 @@
+winered_status,winered_rows,winered_file,winered_crossmatch_n,rv_median_kms,rv_robust_sigma_kms,feh_median,winered_gate,ra_col,dec_col,rv_col,feh_col,winered_valid_coord_n,rv_available_n,feh_available_n
+available,11,C:\Users\USER\Desktop\BH_140\results_BH140_multisurvey_validation_v3\data\raw\winered_bh140_extracted_rows.csv,7,91.72,,,source_level_crossmatch_verified,RA,Dec,RV¯\overline{\mathrm{RV}},not_found,7,1,0

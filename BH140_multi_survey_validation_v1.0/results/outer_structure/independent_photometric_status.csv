@@ -1,0 +1,4 @@
+layer,status,n_sources_or_matches,role,file_or_note
+HST/MGCS photometric crossmatch,available,864.0,central photometric validation; not a wide-field outer-tail confirmation,C:\Users\USER\Desktop\BH_140\results_BH140_multisurvey_validation_v3\data\processed\crossmatch_gaia_mgcs_J_A_A_709_A140_astro.csv
+VIRAC2/VVVX source table,no_direct_coverage_within_2deg,0.0,independent NIR confirmation of outer anisotropy if available,Direct VIRAC2 source-layer availability at the BH140 centre.
+Independent outer-anisotropy photometric confirmation,HST_available_central_only__VIRAC2_unavailable_for_outer,,required before confirmed tidal-tail claim,Use HST for central CMD validation; use matched Gaia controls until direct NIR coverage is obtained.

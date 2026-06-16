@@ -1,0 +1,7 @@
+check,status,value,note
+HST/MGCS crossmatch,available,864,C:\Users\USER\Desktop\BH_140\results_BH140_multisurvey_validation_v3\data\processed\crossmatch_gaia_mgcs_J_A_A_709_A140_astro_phot.csv
+CMD mag column,available,F606W,Detected magnitude column
+CMD color column,available,__F606W_minus_F814W__,F606W-F814W
+Isochrone mass column,available,mass,C:\Users\USER\Desktop\BH_140\isochrone_bh140.csv
+Isochrone mag/color columns,available,F606W / __ISO_F606W_minus_F814W__,auto-detected
+Physical MF gate,physical_MF_computed_with_user_isochrone_and_completeness,187,Completeness-corrected MF computed

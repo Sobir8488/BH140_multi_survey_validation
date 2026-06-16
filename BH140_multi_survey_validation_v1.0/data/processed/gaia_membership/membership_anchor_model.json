@@ -1,0 +1,11 @@
+{
+  "membership_mode": "anchored",
+  "pmra_lit": -14.8685,
+  "pmdec_lit": 1.2164,
+  "expected_parallax_mas": 0.2079002079002079,
+  "cluster_radius_prior_deg": 0.16,
+  "pm_prior_sigma_masyr": 0.85,
+  "parallax_prior_sigma_mas": 0.45,
+  "membership_chi2_cut": 6.0,
+  "membership_temperature": 1.5
+}

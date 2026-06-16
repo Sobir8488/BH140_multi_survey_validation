@@ -1,0 +1,2 @@
+hst_n,valid_mass_n,inner_n,outer_n,split_radius_deg_or_nan,alpha_inner,alpha_inner_err_fit,alpha_outer,alpha_outer_err_fit,delta_alpha_outer_minus_inner,delta_alpha_boot_err,p_delta_alpha_le0,physical_mf_gate,cmd_mag_col,cmd_color_col,iso_mass_col,iso_mag_col,iso_color_col
+864,187,187,0,0.0874262826878755,6.8247236060991066,0.08691369176345225,,,,,,physical_MF_computed_with_user_isochrone_and_completeness,F606W,__F606W_minus_F814W__,mass,F606W,__ISO_F606W_minus_F814W__
